@@ -1,8 +1,9 @@
-Welcome to the Sprint-2 wiki!
+Welcome to the Odyssey wiki!
 
 Hi guys. I will use this Wiki to communicate the status of Odyssey. Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey is going at Sharing Connections.
 
 * **Wed May 25, 2016** - Odyssey alpha test
+* **Fri Jun 3, 2016** - Odyssey V1.0 production release (woot!)
 
 thanks... yow, bill
 
