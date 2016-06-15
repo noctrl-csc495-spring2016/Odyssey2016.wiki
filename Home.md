@@ -2,14 +2,17 @@ Welcome to the Odyssey wiki!
 
 Hi guys. I will use this Wiki to communicate the status of Odyssey. I'll post major milestones here... and more!
 
-## Major Milestones
+
+### Major Milestones
 Huzzah to Odyssey!
 
 * **Wed May 25, 2016** - Odyssey alpha test
 * **Fri Jun 3, 2016** - Odyssey V1.0 production release (woot!)
 
-## Status checks
+
+### Status checks
 Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey is going at Sharing Connections.
+
 * **Jun 15, 2016** - 80 pickups, 25 days
 
 thanks... yow, bill
