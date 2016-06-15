@@ -13,7 +13,7 @@ Huzzah to Odyssey!
 ### Status checks
 Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey is going at Sharing Connections.
 
-* **Jun 15, 2016** - 80 pickups, 25 days
+* **Jun 15, 2016** - 80 pickups, 25 days... all good
 
 thanks... yow, bill
 
