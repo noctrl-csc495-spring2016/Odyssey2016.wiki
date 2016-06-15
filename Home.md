@@ -10,6 +10,9 @@ Huzzah to Odyssey!
 * **Fri Jun 3, 2016** - Odyssey V1.0 production release (woot!)
 
 
+***
+
+
 ### Status checks
 Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey is going at Sharing Connections.
 
