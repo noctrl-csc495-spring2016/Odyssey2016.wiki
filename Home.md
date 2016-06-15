@@ -1,6 +1,10 @@
 Welcome to the Odyssey wiki!
 
 Hi guys. I will use this Wiki to communicate the status of Odyssey. I'll post major milestones here... and more!
+thanks... yow, bill
+
+
+***
 
 
 ### Major Milestones
@@ -18,7 +22,6 @@ Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey 
 
 * **Jun 15, 2016** - 80 pickups, 25 days... all good
 
-thanks... yow, bill
 
 PS - En homage, Charlie M
 
