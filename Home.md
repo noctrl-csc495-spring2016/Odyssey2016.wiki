@@ -22,7 +22,7 @@ Huzzah to Odyssey!
 Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey is going at Sharing Connections.
 
 * **Jun 15, 2016** - 80 pickups, 25 days... all good
-* **Jun 30, 2016** - 141 pickups, 25 days... great! &#x1F34E;
+* **Jun 30, 2016** - 141 pickups, 25 days... great! &#x1F419; &#x1F419; &#x1F419;
 
 
 PS - En homage, Charlie M
