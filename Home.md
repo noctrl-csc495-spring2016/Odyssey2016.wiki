@@ -24,6 +24,7 @@ Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey 
 * **Jun 15, 2016** - 80 pickups, 25 days... all good
 * **Jun 30, 2016** - 141 pickups, 25 days... great! &#x1F419; &#x1F419; &#x1F419;
 * **Jul 30, 2016** - 241 pickups, 25 days... have to add some days after Aug, we'll see how it goes
+* **Aug 25, 2016** - 322 pickups, 29 days... more pickups and added some days, good usage!
 
 PS - En homage, Charlie M
 
