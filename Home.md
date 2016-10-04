@@ -27,7 +27,7 @@ Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey 
 * **Aug 25, 2016** - 322 pickups, 29 days... more pickups and added some days, good usage!
 * **Sep 30, 2016** - 442 pickups, 42 days... going strong!
 * **Oct 4, 2016** - Great meeting at SC with Ryan today. They are now using Odyssey to schedule and track their store pickups. Yow! And I snapped a smidge of the whiteboard... Odyssey training. Yes!
-![](http://www.williamt.com/images/sc_whiteboard.jpg)
+![Odyssey training!](http://www.williamt.com/images/sc_whiteboard.jpg)
 
 PS - En homage, Charlie M
 
