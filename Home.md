@@ -32,6 +32,25 @@ Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey 
 * **Oct 15, 2016** - 507 pickups, 47 days... fantastico!
 * **Dec 27, 2016** - 717 pickups, 67 schedule days... excellent.
 
+***
+
+
+### Last update?
+**Prof Bill - Mar 31, 2017**
+
+I expect this to be my final Odyssey update. Our stats this morning:
+* Number of pickups on record:   1010
+* Number of days on record:   105 
+
+Wow. A thousand pickups over more than 100 days. Fantastico!
+
+Odyssey is a great success. Congrats to all the students who made this project happen; your code is hard at work as we speak. This was a truly outstanding team! 
+[odyssey495.herokuapp.com/about](https://odyssey495.herokuapp.com/about)
+
+I hope you're all doing well. Stop by and say hello some time. Huzzah!
+
+thanks... yow, bill
+
 ![Odyssey training!](http://www.williamt.com/images/sc_whiteboard.jpg)
 
 PS - En homage, Charlie M
