@@ -14,6 +14,7 @@ Huzzah to Odyssey!
 * **Wed May 25, 2016** - Odyssey alpha test
 * **Fri Jun 3, 2016** - Odyssey V1.0 production release (woot!)
 * **Sat Oct 15, 2016** - Odyssey V1.1 production release, great work Kyle L!
+* **Sat Jan 27, 2018** - Odyssey V1.2 production release, great work by Kevin M!
 
 
 ***
