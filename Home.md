@@ -15,7 +15,7 @@ Huzzah to Odyssey!
 * **Fri Jun 3, 2016** - Odyssey V1.0 production release (woot!)
 * **Sat Oct 15, 2016** - Odyssey V1.1 production release, great work Kyle L!
 * **Sat Jan 27, 2018** - Odyssey V1.2 production release, great work by Kevin M!
-* **Sat Jun 1, 2019** - special Odyssey 2019 update non-release to eliminate security alerts in gems we use
+* **Sat Jun 1, 2019** - special Odyssey 2019 update non-release (no new version number) to eliminate security alerts in outdate versions of gems we were using
 
 ***
 
