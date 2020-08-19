@@ -33,6 +33,7 @@ Every once in a while, I'll add a new entry to the wiki on how usage of Odyssey 
 * **Oct 15, 2016** - 507 pickups, 47 days... fantastico!
 * **Dec 27, 2016** - 717 pickups, 67 schedule days... excellent.
 * **Apr 15, 2019** - 2,872 pickups, 322 schedule days... **Odyssey lives!** I did a stats check because Odyssey needs a tune-up. Soon, hopefully, we'll be doing some gem updates and the BIG move to Bootstrap 4.
+* **Aug 19, 2020** - We're up to 3,800 pickups over 420 days. Wow. I logged in and checked because a of (kind of) scary Heroku message that the database needed maintenance. It wasn't any big deal, thankfully. Viva La Odyssey!
 
 ***
 
