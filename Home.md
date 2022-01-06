@@ -71,7 +71,7 @@ So, why is Odyssey ending? When we wrote Odyssey, SC wanted explicit control ove
 
 On a personal note, I'm still at Noctrl as a part-time professor, but I'm not teaching any courses this term. Whatever the future holds, your best bet at contacting me is via my email <williamt@williamt.com>.
 
-Odyssey!
+**Odyssey!**
 
 thanks... yow, bill
 
